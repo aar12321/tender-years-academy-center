@@ -1,0 +1,37 @@
+{
+  "business": "Tender Years Academy Center",
+  "vertical": "health",
+  "category": "Daycare",
+  "city": "Auburn WA",
+  "slug": "tender-years-academy-center",
+  "art_direction": "Dojo orange martial arts; energetic condensed type",
+  "theme_key": "dojo-orange",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#1A1410",
+    "paper": "#FFF8F3",
+    "accent": "#EA580C",
+    "secondary": "#1E3A5F"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(253) 333-8224",
+    "address": "2406 A St SE, Auburn WA 98002",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
